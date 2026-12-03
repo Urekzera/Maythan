@@ -13,7 +13,7 @@
 
   <a class="back" href="index.html">← Home</a>
 
-  <main>
+  <main class="wide collection">
     <header>
       <h1>Food Map</h1>
       <p class="tagline">Everywhere we've eaten together</p>
@@ -21,12 +21,12 @@
     </header>
 
     <!-- Filled in automatically from places.js: every spot with  type: "food" -->
-    <div id="food"></div>
+    <div id="list"></div>
   </main>
 
   <script src="places.js?v=5"></script>
   <script>
-    const foodEl = document.getElementById("food");
+    const foodEl = document.getElementById("list");
     let total = 0;
 
     places.forEach(place => {
@@ -46,7 +46,7 @@
       food.forEach(spot => {
         const li = document.createElement("li");
         const a = document.createElement("a");
-        a.className = "item link";
+        a.className = "item link icon-only";
         a.href = "map.html?spot=" + encodeURIComponent(spot.name);
         a.innerHTML = '<span class="check">🍴</span><span class="item-text"></span><span class="item-date"></span>';
         a.querySelector(".item-text").textContent = spot.name + (spot.notes ? ` · ${spot.notes}` : "");
