@@ -14,7 +14,8 @@ map.on("style.load", () => {
 });
 
 // Zoomed in past this, cities with spots swap their pin for their spots' pins
-const SPOT_ZOOM = 8;
+// (0 = always show the spots, even when zoomed all the way out)
+const SPOT_ZOOM = 0;
 
 const cityPins = [];   // pins of cities that have spots
 const spotPins = [];
