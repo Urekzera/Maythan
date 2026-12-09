@@ -104,6 +104,116 @@ const places = [
     ]
   },
   {
+    name: "San Francisco Bay Area, USA",
+    lat: 37.4419,
+    lng: -122.1430,
+    visited: true,
+    dates: "7/26/2025 - 8/15/2025",
+    notes: "",
+    photos: [],
+    spots: [
+      {
+        name: "San Francisco International Airport (SFO)",
+        lat: 37.6213,
+        lng: -122.3790,
+        date: "2025/07/26",
+        notes: "Landed from Taoyuan ✈️",
+        photos: []
+      },
+      {
+        name: "Costco, Rengstorff Center (Mountain View)",
+        lat: 37.4213,
+        lng: -122.096,
+        date: "2025/07/26",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "In-N-Out Burger, Mountain View",
+        lat: 37.4206,
+        lng: -122.0935,
+        date: "2025/07/26",
+        notes: "",
+        type: "food",
+        photos: []
+      },
+      {
+        name: "Evvia Estiatorio (Palo Alto)",
+        lat: 37.4449,
+        lng: -122.1616,
+        date: "2025/07/30",
+        notes: "",
+        type: "food",
+        photos: []
+      },
+      {
+        name: "Stanford Shopping Center",
+        lat: 37.4434,
+        lng: -122.1716,
+        date: "2025/08/01",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Lazy Dog Restaurant & Bar (Cupertino)",
+        lat: 37.3234,
+        lng: -122.0087,
+        date: "2025/08/02",
+        notes: "",
+        type: "food",
+        photos: []
+      },
+      {
+        name: "Lombard Street (朗伯德街)",
+        lat: 37.8021,
+        lng: -122.4187,
+        date: "2025/08/15",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Aquarium of the Bay",
+        lat: 37.8084,
+        lng: -122.4092,
+        date: "2025/08/15",
+        notes: "Walked past",
+        photos: []
+      },
+      {
+        name: "Pier 39",
+        lat: 37.8087,
+        lng: -122.4098,
+        date: "2025/08/15",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Sea Lions at Pier 39 (看海獅)",
+        lat: 37.8095,
+        lng: -122.4105,
+        date: "2025/08/15",
+        notes: "🦭",
+        photos: []
+      },
+      {
+        name: "Chinatown, San Francisco",
+        lat: 37.7941,
+        lng: -122.4065,
+        date: "2025/08/15",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Kuomintang Headquarters in America (中國國民黨駐美國總支部)",
+        lat: 37.7938,
+        lng: -122.4077,
+        date: "2025/08/15",
+        notes: "Walked past",
+        photos: []
+      }
+    ]
+  },
+  {
     name: "Seattle, USA",
     lat: 47.6105,
     lng: -122.3408,
@@ -111,11 +221,112 @@ const places = [
     dates: "8/8/2025 - 8/12/2025",
     notes: "Visiting Nathan's family and friends in Seattle",
     photos: [],
-    itinerary: [
-      "Day 1 – Pike Place",
-      "Day 2 – Cafés",
-      "Day 3 – Hiking",
-      "Day 4 – Racing with Alberto"
+    spots: [
+      {
+        name: "The Westin Seattle",
+        lat: 47.6135,
+        lng: -122.3381,
+        date: "2025/08/08",
+        notes: "Flew in from the Bay Area and stayed here ✈️",
+        photos: []
+      },
+      {
+        name: "Pike Place Market",
+        lat: 47.6097,
+        lng: -122.3422,
+        date: "2025/08/09",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Pier 58",
+        lat: 47.607,
+        lng: -122.3428,
+        date: "2025/08/09",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "The Dish Cafe",
+        lat: 47.6603,
+        lng: -122.3657,
+        date: "2025/08/10",
+        notes: "",
+        type: "food",
+        photos: []
+      },
+      {
+        name: "Deception Pass State Park Tidelands",
+        lat: 48.4064,
+        lng: -122.6449,
+        date: "2025/08/10",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Samish TDSA",
+        lat: 48.4983,
+        lng: -122.6131,
+        date: "2025/08/10",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Oak Harbor (橡樹港)",
+        lat: 48.2932,
+        lng: -122.6432,
+        date: "2025/08/10",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Fort Ebey State Park",
+        lat: 48.2229,
+        lng: -122.7656,
+        date: "2025/08/10",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Fort Casey Historical State Park (凱西堡州立歷史公園)",
+        lat: 48.1601,
+        lng: -122.6772,
+        date: "2025/08/10",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Clinton Ferry Terminal",
+        lat: 47.975,
+        lng: -122.3496,
+        date: "2025/08/10",
+        notes: "Drove onto the ferry ⛴️",
+        photos: []
+      },
+      {
+        name: "Issaquah",
+        lat: 47.5301,
+        lng: -122.0326,
+        date: "2025/08/11",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Issaquah Salmon Hatchery (鮭魚復育所)",
+        lat: 47.5292,
+        lng: -122.0393,
+        date: "2025/08/11",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Blue Origin Headquarters (Kent)",
+        lat: 47.4082,
+        lng: -122.2395,
+        date: "2025/08/12",
+        notes: "",
+        photos: []
+      }
     ]
   },
   {
@@ -434,6 +645,41 @@ const places = [
         lat: 24.8256,
         lng: 121.0295,
         date: "2025/06/04",
+        notes: "",
+        type: "food",
+        photos: []
+      },
+      {
+        name: "GBA Brewery Restaurant, Zhubei (吉比鮮釀餐廳 竹北店)",
+        lat: 24.8381,
+        lng: 121.0194,
+        date: "2025/06/06",
+        notes: "",
+        type: "food",
+        photos: []
+      },
+      {
+        name: "ABV Caribbean Bar & Kitchen, Zhubei (ABV加勒比海餐酒館 竹北旗艦店)",
+        lat: 24.8207,
+        lng: 121.0267,
+        date: "2025/06/16",
+        notes: "",
+        type: "food",
+        photos: []
+      },
+      {
+        name: "Hsinchu County Gymnasium (新竹縣體育館)",
+        lat: 24.8199,
+        lng: 121.02,
+        date: "2025/06/22",
+        notes: "Played squash 🎾",
+        photos: []
+      },
+      {
+        name: "HOLI Indian Restaurant, Chenggong (活力印度餐廳 竹北成功店)",
+        lat: 24.8189,
+        lng: 121.0259,
+        date: "2025/06/24",
         notes: "",
         type: "food",
         photos: []
@@ -772,6 +1018,14 @@ const places = [
         lng: 121.2342,
         date: "2025/01/31",
         notes: "Our first trip abroad together! ✈️",
+        photos: []
+      },
+      {
+        name: "Taoyuan International Airport (桃園國際機場)",
+        lat: 25.0787,
+        lng: 121.2332,
+        date: "2025/07/26",
+        notes: "Flying to San Francisco ✈️",
         photos: []
       }
     ]
