@@ -419,6 +419,24 @@ const places = [
         date: "2024/12/08",
         notes: "",
         photos: []
+      },
+      {
+        name: "Piccola Enoteca (彼刻義式餐酒館)",
+        lat: 24.8195,
+        lng: 121.0245,
+        date: "2025/05/15",
+        notes: "",
+        type: "food",
+        photos: []
+      },
+      {
+        name: "Takiwa Ramen, Zhuangjing (滝禾製麵所 竹北莊敬店)",
+        lat: 24.8256,
+        lng: 121.0295,
+        date: "2025/06/04",
+        notes: "",
+        type: "food",
+        photos: []
       }
     ]
   },
@@ -701,6 +719,23 @@ const places = [
         lng: 120.286,
         date: "2024/03/02",
         notes: "Next to THSR Tainan Station",
+        photos: []
+      },
+      {
+        name: "Yanhang, Yongkang (鹽行)",
+        lat: 23.0347,
+        lng: 120.2368,
+        date: "2025/05/17",
+        notes: "",
+        photos: []
+      },
+      {
+        name: "Daisy Garden, Ambassador Tainan (雛菊見 台南國賓店)",
+        lat: 22.9955,
+        lng: 120.2341,
+        date: "2025/05/17",
+        notes: "",
+        type: "food",
         photos: []
       }
     ]
