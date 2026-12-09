@@ -264,14 +264,6 @@ const places = [
         photos: []
       },
       {
-        name: "Samish TDSA",
-        lat: 48.4983,
-        lng: -122.6131,
-        date: "2025/08/10",
-        notes: "",
-        photos: []
-      },
-      {
         name: "Oak Harbor (橡樹港)",
         lat: 48.2932,
         lng: -122.6432,
